@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Completed projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&family=Yeseva+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section class="projects">
+    <div class="projects__container">
+      <div class="projects__info">
+        <h1 class="projects__title">Completed<br>projects</h1>
+        <p class="projects__description">
+          Only a small part of the work performed by our company is presented on the site.
+          For 14 years on in the construction market we have made happy more than 1000 families
+        </p>
+
+        <dl class="projects__details">
+          <div class="projects__detail">
+            <dt class="projects__label">City:</dt>
+            <dd class="projects__value" data-field="city">Rostov-on-Don, LCD admiral</dd>
+          </div>
+          <div class="projects__detail">
+            <dt class="projects__label">Apartment area:</dt>
+            <dd class="projects__value" data-field="area">81 m2</dd>
+          </div>
+          <div class="projects__detail">
+            <dt class="projects__label">Repair time:</dt>
+            <dd class="projects__value" data-field="time">3.5 months</dd>
+          </div>
+          <div class="projects__detail">
+            <dt class="projects__label">Repair cost:</dt>
+            <dd class="projects__value" data-field="cost">Upon request</dd>
+          </div>
+        </dl>
+
+        <div class="slider-controls">
+          <button class="slider-controls__arrow slider-controls__arrow_prev" type="button" aria-label="Previous slide">
+            <img src="images/arrow-left.svg" alt="">
+          </button>
+          <div class="slider-controls__dots" role="tablist" aria-label="Slides">
+            <button class="slider-controls__dot slider-controls__dot_active" type="button" data-index="0" aria-label="Slide 1" aria-selected="true"></button>
+            <button class="slider-controls__dot" type="button" data-index="1" aria-label="Slide 2" aria-selected="false"></button>
+            <button class="slider-controls__dot" type="button" data-index="2" aria-label="Slide 3" aria-selected="false"></button>
+          </div>
+          <button class="slider-controls__arrow slider-controls__arrow_next" type="button" aria-label="Next slide">
+            <img src="images/arrow-right.svg" alt="">
+          </button>
+        </div>
+      </div>
+
+      <div class="slider">
+        <ul class="slider__links">
+          <li>
+            <button class="slider__link slider__link_active" type="button" data-index="0">Rostov-on-Don, Admiral</button>
+          </li>
+          <li>
+            <button class="slider__link" type="button" data-index="1">Sochi Thieves</button>
+          </li>
+          <li>
+            <button class="slider__link" type="button" data-index="2">Rostov-on-Don, Patriotic</button>
+          </li>
+        </ul>
+
+        <div class="slider__images">
+          <img class="slider__image slider__image_active" src="images/slide-1.png" alt="Rostov-on-Don, LCD admiral">
+          <img class="slider__image" src="images/slide-2.png" alt="Sochi Thieves">
+          <img class="slider__image" src="images/slide-3.png" alt="Rostov-on-Don, Patriotic">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: #131313;
+  color: #ffffff;
+  font-family: "Nunito Sans", Arial, sans-serif;
+}
+
+button {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.projects {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 0;
+}
+
+.projects__container {
+  width: min(1170px, calc(100% - 80px));
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.projects__info {
+  width: 442px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.projects__title {
+  position: relative;
+  display: inline-block;
+  width: fit-content;
+  font-family: "Yeseva One", serif;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 37px;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: #e3b873;
+}
+
+.projects__title::after {
+  content: "";
+  position: absolute;
+  left: calc(100% + 22px);
+  bottom: 10px;
+  width: 92px;
+  height: 1px;
+  background-color: #e3b873;
+}
+
+.projects__description {
+  margin-top: 48px;
+  max-width: 442px;
+  font-size: 14px;
+  line-height: 27px;
+}
+
+.projects__details {
+  margin-top: 42px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 40px;
+  row-gap: 28px;
+}
+
+.projects__label {
+  font-family: "Yeseva One", serif;
+  font-size: 18px;
+  line-height: 21px;
+  text-transform: uppercase;
+  color: #e3b873;
+}
+
+.projects__value {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.slider-controls {
+  margin-top: auto;
+  padding-top: 72px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.slider-controls__arrow {
+  width: 42px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.slider-controls__arrow img {
+  width: 42px;
+  height: 13px;
+}
+
+.slider-controls__arrow:hover img,
+.slider-controls__arrow:focus-visible img {
+  opacity: 0.7;
+}
+
+.slider-controls__dots {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.slider-controls__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.3);
+  transition: background-color 0.25s ease;
+}
+
+.slider-controls__dot:hover,
+.slider-controls__dot:focus-visible,
+.slider-controls__dot_active {
+  background-color: #ffffff;
+}
+
+.slider {
+  width: 679px;
+  flex-shrink: 0;
+}
+
+.slider__links {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 42px;
+}
+
+.slider__link {
+  font-family: "Yeseva One", serif;
+  font-size: 14px;
+  line-height: 16px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.3);
+  padding-bottom: 6px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.slider__link:hover,
+.slider__link:focus-visible,
+.slider__link_active {
+  color: #e3b873;
+  border-bottom-color: #e3b873;
+}
+
+.slider__images {
+  position: relative;
+  width: 679px;
+  height: 482px;
+  overflow: hidden;
+}
+
+.slider__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+
+.slider__image_active {
+  opacity: 1;
+}
+
+@media (max-width: 1200px) {
+  .projects__container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .projects__info,
+  .slider,
+  .slider__images {
+    width: min(679px, 100%);
+  }
+
+  .slider-controls {
+    margin-top: 48px;
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .projects {
+    padding: 40px 0;
+  }
+
+  .projects__container {
+    width: calc(100% - 32px);
+  }
+
+  .projects__title::after {
+    display: none;
+  }
+
+  .slider__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .slider__images {
+    height: auto;
+    aspect-ratio: 679 / 482;
+  }
+}
